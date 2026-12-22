@@ -1,0 +1,74 @@
+{
+  "schema": "tenko.public-plugin/v1",
+  "id": "tenko.panel.skills",
+  "tag": "v0.3.2",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 32,
+      "sha256": "7dd2439768760670fa458f9401e5b006c1613ee91d1be347b7b6b57a215de9be"
+    },
+    {
+      "path": "Cargo.lock",
+      "bytes": 8579,
+      "sha256": "2cb6a957ea9918fcf1e4e21e2498ea06f687574f68efd2f219c132b0290461cd"
+    },
+    {
+      "path": "Cargo.toml",
+      "bytes": 208,
+      "sha256": "fa19ddc7a4ec724cf73a5212aeaf435300d1600f8fd4061c8bb317e1405df49b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2230,
+      "sha256": "40bdb26b13b4fd44f9926355b8e780a364fdd89d4cf34567a627d3d72ba07102"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 1766,
+      "sha256": "242be7b9751e566bc21240bbc95fb6ef4e39e6ec6222e590531989a10fbe03ed"
+    },
+    {
+      "path": "sdk/Cargo.toml",
+      "bytes": 144,
+      "sha256": "091eb9d6ccd9cdd0c5e327b810ec6eaefe330102cffa72f0b0b1d4a9666d929c"
+    },
+    {
+      "path": "sdk/src/lib.rs",
+      "bytes": 2888,
+      "sha256": "688ea88def868e37d90d27f41090253572dd5b13661f2af3934a792fecc2955a"
+    },
+    {
+      "path": "src/lib.rs",
+      "bytes": 19038,
+      "sha256": "c6e11364c4bd44750ea17b5dc6832abc53f93304c7d24814c4660c275c7ddc04"
+    },
+    {
+      "path": "wit/public-services-v1.wit",
+      "bytes": 483,
+      "sha256": "89825407bf93d0a591113bccbce670f7e3c4b2dc504f526b1f131faf7f5bc427"
+    },
+    {
+      "path": "wit/public-widget-v1.wit",
+      "bytes": 544,
+      "sha256": "f97ec5d5be70e32a58bb569d73c24142699305b515cd0a6261e204653ff935c9"
+    }
+  ],
+  "assets": [
+    {
+      "path": "e360df86dcd05229fd1063aaebf543fe2c2bf38e802858db098b08b0ab47e6a5.json",
+      "bytes": 36120,
+      "sha256": "e360df86dcd05229fd1063aaebf543fe2c2bf38e802858db098b08b0ab47e6a5"
+    },
+    {
+      "path": "tenko.panel.skills-0.3.2.tar.gz",
+      "bytes": 64080,
+      "sha256": "a57975b9a8562b610d04681fb6f0d4b454f9dc510f453e38a61dc85bd34e1f16"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "tenko.panel.skills",
+  "name": "Agent and skill library",
+  "version": "0.3.2",
+  "description": "Arrange AI Agents and Skills. Choose the order, details, model grouping and row tools of the Library tab's agent and skill lists, and the order and labels of an open editor's blocks and fields. Tenko keeps every field and never saves on a layout change.",
+  "runtime": "wasm",
+  "component": "plugin.component.wasm",
+  "minApiVersion": "1.0.0",
+  "capabilities": {},
+  "contributes": {
+    "panelLayout": {
+      "widget": "tools",
+      "surface": "skills"
+    },
+    "widgets": [
+      {
+        "id": "tools",
+        "label": "Agent and skill library",
+        "icon": "layout",
+        "menus": [
+          "panel"
+        ],
+        "formFactors": [
+          "desktop"
+        ]
+      }
+    ],
+    "settings": {
+      "fields": [
+        {
+          "id": "layout",
+          "type": "select",
+          "label": "Layout",
+          "default": "library",
+          "options": [
+            {
+              "value": "library",
+              "label": "Library"
+            },
+            {
+              "value": "editor",
+              "label": "Open editors"
+            },
+            {
+              "value": "author",
+              "label": "Authoring"
+            }
+          ]
+        }
+      ]
+    },
+    "orchestration": {
+      "intent": "agents-and-skills",
+      "description": "Browse AI agents and skills, inspect an agent or find a skill in the library or editor.",
+      "keywords": [
+        "ai agents",
+        "agent library",
+        "skills",
+        "skill editor",
+        "skills library",
+        "agent settings"
+      ],
+      "domains": [
+        "development",
+        "settings",
+        "navigation"
+      ]
+    }
+  }
+}
